@@ -1,0 +1,6 @@
+{
+  "AllowOrigins": ["http://localhost:5500"],
+  "AllowMethods": ["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
+  "AllowHeaders": ["content-type"],
+  "MaxAge": 3000
+}

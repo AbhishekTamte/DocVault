@@ -1,0 +1,24 @@
+@media (max-width: 1000px) {
+  .sidebar { transform: translateX(-110%); visibility: hidden; transition: transform .2s, visibility .2s; background: rgba(255, 255, 255, .98); }
+  .nav-open .sidebar { transform: none; visibility: visible; }
+  .nav-open .scrim { position: fixed; inset: 0; z-index: 15; background: rgba(23, 32, 51, .3); }
+  .shell { margin-left: 0; padding: 12px 12px 40px; }
+  #menu-toggle { display: inline-grid; }
+  .columns { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .topbar { gap: 4px; padding: 6px 8px; }
+  .search { min-width: 0; }
+  #mode, .avatar { display: none; }
+  .stats, .folder-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .modal.drawer { width: 100vw; max-width: 100vw; border-radius: 0; }
+  .doc { flex-wrap: wrap; }
+  .doc .badge { order: 5; margin-left: 50px; flex-basis: auto; }
+  .doc-main { flex-basis: 120px; }
+  .rows li { flex-wrap: wrap; }
+  .toolbar select { flex: 1 1 40%; }
+  .page-head .actions { width: 100%; justify-content: flex-start; }
+  .props { grid-template-columns: 110px minmax(0, 1fr); }
+}

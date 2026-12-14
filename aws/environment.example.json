@@ -1,0 +1,11 @@
+{
+  "api_lambda": {
+    "TABLE_NAME": "DocVaultData",
+    "DOCUMENT_BUCKET": "<your-private-document-bucket>",
+    "ALLOWED_ORIGIN": "http://localhost:5500"
+  },
+  "reminder_lambda": {
+    "TABLE_NAME": "DocVaultData",
+    "SNS_TOPIC_ARN": "arn:aws:sns:<REGION>:<ACCOUNT_ID>:DocVaultReminders"
+  }
+}
